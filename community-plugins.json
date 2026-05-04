@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "anotum",
+    "name": "Anotum",
+    "author": "Anotum",
+    "description": "Sync your Anotum highlights and notes to Obsidian",
+    "repo": "anotum/obsidian-anotum"
   }
 ]
