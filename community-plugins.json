@@ -19253,7 +19253,7 @@
     "id": "anotum",
     "name": "Anotum",
     "author": "Anotum",
-    "description": "Sync your Anotum highlights and notes to Obsidian",
+    "description": "Sync your Anotum highlights and notes.",
     "repo": "anotum/obsidian-anotum"
   }
 ]
