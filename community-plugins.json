@@ -19253,7 +19253,7 @@
     "id": "folder-crypto",
     "name": "Folder Crypto",
     "author": "JasonSting",
-    "description": "Lock Obsidian folders and optionally encrypt Markdown files inside selected folders.",
+    "description": "Lock folders and optionally encrypt Markdown files inside selected folders.",
     "repo": "jasonsting622-netizen/folder-crypto"
   }
 ]
