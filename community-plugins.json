@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "the-deleometer",
+    "name": "The Deleometer",
+    "author": "Michelle G Dyason",
+    "description": "A plugin for deep self-discovery journaling using AI. Use analysis history, and export options. Requires an OpenAI API key.",
+    "repo": "MichelleGDyason/The_Obsidian_Deleometer_v2"
   }
 ]
