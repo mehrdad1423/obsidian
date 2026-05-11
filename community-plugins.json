@@ -1,5 +1,12 @@
 [
   {
+  	"id": "folder-color-plugin",
+  	"name": "Folder Color",
+    "author": "Noe AV",
+  	"description": "Assign gradient colors to folders and files in the file explorer",
+  	"repo": "noe-av/folder-color"
+  },  
+  {
     "id": "nldates-obsidian",
     "name": "Natural Language Dates",
     "author": "Argentina Ortega Sainz",
