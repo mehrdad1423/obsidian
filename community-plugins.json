@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "markdownvault",
+    "name": "MarkdownVault",
+    "author": "Denis Hennessy",
+    "description": "Publish your notes directly to an app on your user's phones. Requires a free account at https://markdownvault.com.",
+    "repo": "dhennessy/MarkdownVaultObsidianPlugin"
   }
 ]
