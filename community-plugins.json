@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "cortex-capture",
+    "name": "Cortex 2.0",
+    "author": "Aragorn Meulendijks",
+    "description": "Quick-capture checklist view with image support, mobile-first design, and URI handler for Android automation.",
+    "repo": "Aragorn2046/cortex-capture"
   }
 ]
