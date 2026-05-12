@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "omnifocus-task-sync",
+    "name": "OmniFocus Task Sync",
+    "author": "Jim Mitchell",
+    "description": "Send uncompleted tasks from the active note to your OmniFocus inbox, then mark them complete in the editor.",
+    "repo": "jimmitchell/tasks-to-omnifocus"
   }
 ]
