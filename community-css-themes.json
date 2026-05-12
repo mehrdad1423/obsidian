@@ -3558,5 +3558,12 @@
     "repo": "jkvetina/obsidian-one-oracle-developer",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Nu Ayu",
+    "author": "Paralloid",
+    "repo": "MrParalloid/nu-ayu",
+    "screenshot": "ayu-screenshot.jpg",
+    "modes": ["dark", "light"]
   }
 ]
