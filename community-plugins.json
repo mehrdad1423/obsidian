@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "codex-bridge",
+    "name": "Codex Bridge",
+    "author": "LukeJiaoR",
+    "description": "Local bridge for using vault notes with Codex and importing replies.",
+    "repo": "ranjugao/codex-bridge"
   }
 ]
