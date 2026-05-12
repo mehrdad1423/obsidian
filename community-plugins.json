@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "graph-label-above",
+    "name": "Graph Label Above",
+    "author": "James Farley",
+    "description": "Accessibility improvement for node labels moving them above nodes, complete with a distance slider and optional color overrides.",
+    "repo": "AgileSmagile/obsidian-graph-label-above"
   }
 ]
