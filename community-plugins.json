@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "claude-code-skills",
+    "name": "Claude Code Skills",
+    "author": "p3nguln5",
+    "description": "Stream Claude Code skill responses into a persistent side panel from any note.",
+    "repo": "p3nguln5/obsidian-claude-code-skills"
   }
 ]
