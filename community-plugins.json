@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
-  }
+  },
+  {
+  "id": "lark-sync",
+  "name": "Lark Sync",
+  "author": "linya",
+  "description": "Sync documents from Feishu (Lark) cloud drive into your vault.",
+  "repo": "liwenmeng/obsidian-lark-sync"
+}
 ]
