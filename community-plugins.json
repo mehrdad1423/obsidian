@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "s3-sync-and-backup",
+    "name": "S3 Sync & Backup",
+    "author": "Ceilão Labs",
+    "description": "Vault synchronization and scheduled backups across devices using S3-compatible storage (AWS S3, Cloudflare R2, RustFS, etc.) with optional end-to-end encryption.",
+    "repo": "ceilaolabs/obsidian-s3-sync-and-backup"
   }
 ]
