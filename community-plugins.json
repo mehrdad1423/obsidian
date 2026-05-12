@@ -19250,7 +19250,7 @@
     "repo": "santiyounger/wpm-reading-time"
   }, 
   {
-  	"id": "folder-color", 
+  	"id": "folder-color",
   	"name": "Folder Color",
     "author": "Noe AV",
   	"description": "Assign gradient colors to folders and files in the file explorer.",
