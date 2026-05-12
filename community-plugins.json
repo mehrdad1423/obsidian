@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "notion-sync",
+    "name": "Notion Sync",
+    "author": "JongSim",
+    "description": "Sync Markdown notes, file attachments, and folder structure to Notion.",
+    "repo": "zc142365/obsidian-notion-sync"
   }
 ]
