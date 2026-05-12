@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "neuralnotes",
+    "name": "NeuralNotes",
+    "author": "Jonathan Fielding",
+    "description": "Interact with Claude Code, with a chat that that can read and edit your vault notes.",
+    "repo": "jonathan-fielding/NeuralNotes"
   }
 ]
