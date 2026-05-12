@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+    "id": "lean-terminal",
+    "name": "Lean Terminal",
+    "author": "LeanProductivity",
+    "description": "Embedded terminal panel powered by xterm.js and node-pty - no external windows.",
+    "repo": "sdkasper/lean-obsidian-terminal"
   }
 ]
