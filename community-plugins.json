@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+  {
+  "id": "bujuan",
+  "name": "Bujuan",
+  "author": "Shang Gao",
+  "description": "Organize daily goals in a focused workbench with AI next-step suggestions, inspiration notes, and progress history.",
+  "repo": "gaschengshi/bujuan"
   }
 ]
